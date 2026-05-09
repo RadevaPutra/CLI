@@ -1,0 +1,17 @@
+[projects.'c:\users\radev']
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+
+[windows]
+sandbox = "elevated"
+
+[mcp_servers.burp]
+command = "java"
+args = [
+    "-jar",
+    "C:\\tools\\mcp-proxy.jar",
+    "--sse-url",
+    "http://127.0.0.1:9876"
+]
