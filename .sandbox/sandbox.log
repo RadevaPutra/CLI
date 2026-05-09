@@ -1,0 +1,81 @@
+[2026-05-08T14:06:06.560732700+00:00] ensuring sandbox users offline=CodexSandboxOffline online=CodexSandboxOnline
+[2026-05-08T14:06:07.654489900+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_udp protocol=17 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-1606530714-2499504725-817917953-1004)
+[2026-05-08T14:06:08.444239300+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_tcp protocol=6 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-1606530714-2499504725-817917953-1004)
+[2026-05-08T14:06:09.370947200+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_tcp protocol=6 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=1-65535 LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-1606530714-2499504725-817917953-1004)
+[2026-05-08T14:06:10.185981800+00:00] firewall rule configured name=codex_sandbox_offline_block_outbound protocol=256 RemoteAddresses=0.0.0.0-126.255.255.255,128.0.0.0-255.255.255.255,::,::2-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-1606530714-2499504725-817917953-1004)
+[2026-05-08T14:06:10.242648700+00:00] WFP setup succeeded for CodexSandboxOffline with 12 installed filters
+[2026-05-08T14:06:10.531282100+00:00] granting write ACE to C:\Users\radev\-1.14-windows.xml for sandbox group and capability SID
+[2026-05-08T14:06:10.532629800+00:00] granting write ACE to C:\Users\radev\.android for sandbox group and capability SID
+[2026-05-08T14:06:10.533285700+00:00] granting write ACE to C:\Users\radev\.antigravity for sandbox group and capability SID
+[2026-05-08T14:06:10.534331300+00:00] granting write ACE to C:\Users\radev\.cache for sandbox group and capability SID
+[2026-05-08T14:06:10.534976300+00:00] granting write ACE to C:\Users\radev\.copilot for sandbox group and capability SID
+[2026-05-08T14:06:10.535802900+00:00] granting write ACE to C:\Users\radev\.dlv for sandbox group and capability SID
+[2026-05-08T14:06:10.536406100+00:00] granting write ACE to C:\Users\radev\.dotnet for sandbox group and capability SID
+[2026-05-08T14:06:10.537390500+00:00] granting write ACE to C:\Users\radev\.emulator_console_auth_token for sandbox group and capability SID
+[2026-05-08T14:06:10.538064200+00:00] granting write ACE to C:\Users\radev\.gemini for sandbox group and capability SID
+[2026-05-08T14:06:10.538659200+00:00] granting write ACE to C:\Users\radev\.gradle for sandbox group and capability SID
+[2026-05-08T14:06:10.539501700+00:00] granting write ACE to C:\Users\radev\.idlerc for sandbox group and capability SID
+[2026-05-08T14:06:10.540342600+00:00] granting write ACE to C:\Users\radev\.ipynb_checkpoints for sandbox group and capability SID
+[2026-05-08T14:06:10.541181500+00:00] granting write ACE to C:\Users\radev\.ipython for sandbox group and capability SID
+[2026-05-08T14:06:10.541985500+00:00] granting write ACE to C:\Users\radev\.jupyter for sandbox group and capability SID
+[2026-05-08T14:06:10.542628200+00:00] granting write ACE to C:\Users\radev\.kettle for sandbox group and capability SID
+[2026-05-08T14:06:10.543475100+00:00] granting write ACE to C:\Users\radev\.m2 for sandbox group and capability SID
+[2026-05-08T14:06:10.544267600+00:00] granting write ACE to C:\Users\radev\.matplotlib for sandbox group and capability SID
+[2026-05-08T14:06:10.545074400+00:00] granting write ACE to C:\Users\radev\.ms-ad for sandbox group and capability SID
+[2026-05-08T14:06:10.545883700+00:00] granting write ACE to C:\Users\radev\.nuget for sandbox group and capability SID
+[2026-05-08T14:06:10.547026900+00:00] granting write ACE to C:\Users\radev\.pentaho for sandbox group and capability SID
+[2026-05-08T14:06:10.547898100+00:00] granting write ACE to C:\Users\radev\.QtWebEngineProcess for sandbox group and capability SID
+[2026-05-08T14:06:10.548778100+00:00] granting write ACE to C:\Users\radev\.redhat for sandbox group and capability SID
+[2026-05-08T14:06:10.549620500+00:00] granting write ACE to C:\Users\radev\.swt for sandbox group and capability SID
+[2026-05-08T14:06:10.550363600+00:00] granting write ACE to C:\Users\radev\.VirtualBox for sandbox group and capability SID
+[2026-05-08T14:06:10.550984600+00:00] granting write ACE to C:\Users\radev\.vscode for sandbox group and capability SID
+[2026-05-08T14:06:10.551595800+00:00] granting write ACE to C:\Users\radev\.vscode-shared for sandbox group and capability SID
+[2026-05-08T14:06:10.552197200+00:00] granting write ACE to C:\Users\radev\.zenmap for sandbox group and capability SID
+[2026-05-08T14:06:10.552904300+00:00] granting write ACE to C:\Users\radev\AppData for sandbox group and capability SID
+[2026-05-08T14:06:10.553786600+00:00] granting write ACE to C:\Users\radev\Local Settings for sandbox group and capability SID
+[2026-05-08T14:06:10.554523400+00:00] granting write ACE to C:\Users\radev\Cookies for sandbox group and capability SID
+[2026-05-08T14:06:10.555199+00:00] granting write ACE to C:\Users\radev\AppData\Local\Temp for sandbox group and capability SID
+[2026-05-08T14:06:10.556053500+00:00] granting write ACE to C:\Users\radev\Application Data for sandbox group and capability SID
+[2026-05-08T14:06:10.556881900+00:00] granting write ACE to C:\Users\radev\NetHood for sandbox group and capability SID
+[2026-05-08T14:06:10.557638100+00:00] granting write ACE to C:\Users\radev\PrintHood for sandbox group and capability SID
+[2026-05-08T14:06:10.558170800+00:00] granting write ACE to C:\Users\radev\Recent for sandbox group and capability SID
+[2026-05-08T14:06:10.558942200+00:00] granting write ACE to C:\Users\radev\SendTo for sandbox group and capability SID
+[2026-05-08T14:06:10.559454200+00:00] granting write ACE to C:\Users\radev\Start Menu for sandbox group and capability SID
+[2026-05-08T14:06:10.560400700+00:00] granting write ACE to C:\Users\radev\Templates for sandbox group and capability SID
+[2026-05-08T14:06:10.561018900+00:00] granting write ACE to C:\Users\radev\Contacts for sandbox group and capability SID
+[2026-05-08T14:06:10.561958100+00:00] granting write ACE to C:\Users\radev\Creative Cloud Files  radeva.jayesta@gmail.com D213256361CBE8AD0A495C70@AdobeID for sandbox group and capability SID
+[2026-05-08T14:06:10.562629600+00:00] granting write ACE to C:\Users\radev\CrossDevice for sandbox group and capability SID
+[2026-05-08T14:06:10.563584100+00:00] granting write ACE to C:\Users\radev\Cyber.xml for sandbox group and capability SID
+[2026-05-08T14:06:10.564205200+00:00] granting write ACE to C:\Users\radev\Documents for sandbox group and capability SID
+[2026-05-08T14:06:10.564977400+00:00] granting write ACE to C:\Users\radev\Downloads for sandbox group and capability SID
+[2026-05-08T14:06:10.565377900+00:00] granting write ACE to C:\Users\radev\Favorites for sandbox group and capability SID
+[2026-05-08T14:06:10.565941700+00:00] granting write ACE to C:\Users\radev\go for sandbox group and capability SID
+[2026-05-08T14:06:10.566303100+00:00] granting write ACE to C:\Users\radev\Links for sandbox group and capability SID
+[2026-05-08T14:06:10.566880700+00:00] granting write ACE to C:\Users\radev\Music for sandbox group and capability SID
+[2026-05-08T14:06:10.567436200+00:00] granting write ACE to C:\Users\radev\mysql for sandbox group and capability SID
+[2026-05-08T14:06:10.568302300+00:00] granting write ACE to C:\Users\radev\New folder for sandbox group and capability SID
+[2026-05-08T14:06:10.569219100+00:00] granting write ACE to C:\Users\radev\NFS MW Installed for sandbox group and capability SID
+[2026-05-08T14:06:10.569920100+00:00] granting write ACE to C:\Users\radev\NTUSER.DAT for sandbox group and capability SID
+[2026-05-08T14:06:10.570612400+00:00] granting write ACE to C:\Users\radev\ntuser.dat.LOG1 for sandbox group and capability SID
+[2026-05-08T14:06:10.571370600+00:00] granting write ACE to C:\Users\radev\ntuser.dat.LOG2 for sandbox group and capability SID
+[2026-05-08T14:06:10.572027900+00:00] granting write ACE to C:\Users\radev\NTUSER.DAT{8f51631b-8f97-11f0-b4f8-9f0093329ce2}.TM.blf for sandbox group and capability SID
+[2026-05-08T14:06:10.572673400+00:00] granting write ACE to C:\Users\radev\NTUSER.DAT{8f51631b-8f97-11f0-b4f8-9f0093329ce2}.TMContainer00000000000000000001.regtrans-ms for sandbox group and capability SID
+[2026-05-08T14:06:10.573554200+00:00] granting write ACE to C:\Users\radev\NTUSER.DAT{8f51631b-8f97-11f0-b4f8-9f0093329ce2}.TMContainer00000000000000000002.regtrans-ms for sandbox group and capability SID
+[2026-05-08T14:06:10.574487400+00:00] granting write ACE to C:\Users\radev\ntuser.ini for sandbox group and capability SID
+[2026-05-08T14:06:10.575016800+00:00] granting write ACE to C:\Users\radev\OneDrive for sandbox group and capability SID
+[2026-05-08T14:06:10.575597700+00:00] granting write ACE to C:\Users\radev\Saved Games for sandbox group and capability SID
+[2026-05-08T14:06:10.576176800+00:00] granting write ACE to C:\Users\radev\Searches for sandbox group and capability SID
+[2026-05-08T14:06:10.577026100+00:00] granting write ACE to C:\Users\radev\source for sandbox group and capability SID
+[2026-05-08T14:06:10.578583500+00:00] granting write ACE to C:\Users\radev\StudioProjects for sandbox group and capability SID
+[2026-05-08T14:06:10.617902500+00:00] read-acl-only mode: applying read ACLs
+[2026-05-08T14:06:10.618828500+00:00] granting write ACE to C:\Users\radev\TpMod11 for sandbox group and capability SID
+[2026-05-08T14:06:10.619490500+00:00] granting write ACE to C:\Users\radev\Ubiquiti UniFi for sandbox group and capability SID
+[2026-05-08T14:06:10.620156400+00:00] granting write ACE to C:\Users\radev\Untitled.ipynb for sandbox group and capability SID
+[2026-05-08T14:06:10.620784700+00:00] granting write ACE to C:\Users\radev\Videos for sandbox group and capability SID
+[2026-05-08T14:06:10.621551300+00:00] granting write ACE to C:\Users\radev\VirtualBox VMs for sandbox group and capability SID
+[2026-05-08T14:06:10.622260800+00:00] granting read ACE to C:\Users\radev\.codex for sandbox users
+[2026-05-08T14:06:26.549242400+00:00] granting read ACE to C:\Users\radev\AppData\Local for sandbox users
+[2026-05-08T14:15:57.900048400+00:00] granting read ACE to C:\Users\radev\AppData\Roaming for sandbox users
+[2026-05-08T14:16:36.846123100+00:00] read ACL run completed
+[2026-05-08T14:16:40.556920300+00:00] applied deny ACE to protect C:\Users\radev\.codex
+[2026-05-08 21:16:40.570 codex-windows-sandbox-setup.exe] setup binary completed
