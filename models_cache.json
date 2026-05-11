@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-05-09T09:22:22.970227400Z",
+  "fetched_at": "2026-05-10T13:35:41.003578100Z",
   "etag": "W/\"873700a10f77b476ca3c14095cbb5270\"",
-  "client_version": "0.129.0",
+  "client_version": "0.130.0",
   "models": [
     {
       "slug": "gpt-5.5",
